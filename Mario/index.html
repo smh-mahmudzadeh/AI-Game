@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101524">
+  <title>Little Hero | Pixel Adventure</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/levels.js"></script>
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/game.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="masthead"><a class="wordmark" href="#" aria-label="Game home"><span class="mark">M</span><span><b>Little Hero</b><small>A three-stage pixel adventure</small></span></a><div class="top-actions"><button id="sound-toggle" class="icon-btn" type="button" title="Sound">♫ Sound on</button><button id="fullscreen" class="icon-btn" type="button">⛶ Fullscreen</button></div></header>
+    <section class="game-shell" aria-label="Platform game">
+      <div class="hud">
+        <div class="hud-group"><div class="hud-item"><span class="label">SCORE</span><b id="score">000000</b></div><div class="hud-item"><span class="label">COINS</span><b><i class="coin-mini"></i><span id="coins">00</span></b></div></div>
+        <div class="world-title"><span id="world-name">Green Fields</span><b id="world">1 - 1</b></div>
+        <div class="hud-group"><div class="hud-item"><span class="label">LIVES</span><b id="lives">3</b></div><div class="hud-item time-item"><span class="label">TIME</span><b id="time">400</b></div></div>
+      </div>
+      <div class="screen"><canvas id="game" width="320" height="180" aria-label="Pixel game screen"></canvas>
+        <div id="overlay" class="overlay"><div class="panel"><div id="panel-art" class="panel-art"><span class="pixel-mario">●</span><span class="pixel-coin">◆</span></div><p class="eyebrow" id="eyebrow">THREE WORLDS, ONE HERO</p><h1 id="panel-title">Your adventure begins</h1><p id="panel-copy">Leap across platforms, collect coins and power-ups, and find your way to the castle.</p><div class="panel-actions"><button id="main-action" class="play-btn" type="button">Start Game</button><button id="howto" class="quiet-btn" type="button">How to Play</button></div><p id="help-copy" class="help-copy hidden">Move: ← → or A / D · Jump: Space / ↑ · Enter pipe: ↓ · Run: Shift · Fire: X · Pause: P · Restart: R</p></div></div>
+      </div>
+      <div class="game-foot"><span class="status-pill"><i class="dot"></i><span id="status">Ready to start</span></span><span class="hint-desktop">Move <kbd>←</kbd><kbd>→</kbd> · Jump <kbd>Space</kbd> · Run <kbd>Shift</kbd></span><button id="pause" class="pause-btn" type="button">Ⅱ Pause</button></div>
+    </section>
+    <div class="touch-controls" aria-label="Touch controls"><div class="dpad"><button class="touch" data-key="left" aria-label="Move left">◀</button><button class="touch" data-key="right" aria-label="Move right">▶</button></div><div class="touch-actions"><button class="touch run-touch" data-key="run" aria-label="Run">⚡</button><button class="touch jump-touch" data-key="jump" aria-label="Jump">▲</button><button class="touch fire-touch" data-key="fire" aria-label="Fire">✦</button></div></div>
+    <footer>An indie pixel-art game with code-generated audio · <span>Inspired by classic platform games</span></footer>
+  </main>
+</body>
+</html>
